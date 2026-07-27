@@ -92,7 +92,7 @@ Notion Link : https://app.notion.com/p/Redux-Toolkit-My-Learning-Journey-3aa376b
 Replace with your Vercel URL
 
 ```
-
+Live Project Link : https://redux-project-5xwk-34yp958e4-myprojects01.vercel.app/
 
 
 ---
