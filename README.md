@@ -1,12 +1,138 @@
-# React + Vite
+# 🚀 Redux Toolkit Productivity Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern Todo Dashboard built using **React**, **Redux Toolkit**, and **Tailwind CSS** as part of the **Redux Toolkit Mini Hackathon 2026**.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 📖 Overview
 
-## Expanding the ESLint configuration
+This project demonstrates how Redux Toolkit can be used to manage global application state efficiently.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+It includes multiple Redux slices and showcases CRUD operations with a clean, responsive UI.
+
+---
+
+## ✨ Features
+
+### 📝 Todo Management
+
+- Add Tasks
+- Edit Tasks
+- Delete Tasks
+- Mark Tasks as Completed
+
+### 🔢 Counter
+
+- Increment
+- Decrement
+- Reset
+
+### 🎨 UI
+
+- Responsive Design
+- Black & Yellow Theme
+- Modern Dashboard Layout
+- Built with Tailwind CSS
+
+---
+
+## 🛠 Tech Stack
+
+- React.js
+- Redux Toolkit
+- React Redux
+- Tailwind CSS
+- Vite
+- JavaScript (ES6)
+
+---
+
+## 📂 Project Structure
+
+```text
+src/
+│
+├── app/
+│   └── store.js
+│
+├── features/
+│   ├── counter/
+│   │   ├── Counter.jsx
+│   │   └── counterSlice.js
+│   │
+│   └── todo/
+│       ├── Todo.jsx
+│       └── todoSlice.js
+│
+├── App.jsx
+├── main.jsx
+└── index.css
+```
+
+---
+
+## 📸 Screenshots
+
+
+
+
+
+## 📄 Documentation
+
+📘 **Redux Toolkit Learning Notes**
+
+**Documentation Link:**
+
+Notion Link : https://app.notion.com/p/Redux-Toolkit-My-Learning-Journey-3aa376ba1ee080018dd8ccdfcc862357?source=copy_link
+
+
+
+## 🌐 Live Demo
+
+Replace with your Vercel URL
+
+```
+
+
+
+---
+
+## 🎥 Project Explanation
+
+Attach the video link after uploading.
+
+---
+
+## 🎯 What I Learned
+
+During this project, I learned:
+
+- Why Redux Toolkit exists
+- State Management
+- Store
+- Slices
+- Reducers
+- Actions
+- configureStore()
+- createSlice()
+- useDispatch()
+- useSelector()
+- Redux Data Flow
+- Multiple Slices
+
+---
+
+## 🙏 Acknowledgements
+
+- Redux Toolkit Official Documentation
+- React Documentation
+- Sheryians Coding School
+- Redux Toolkit Mini Hackathon 2026
+
+---
+
+## 👨‍💻 Author
+
+**Farhan**
+
+Mini Hackathon 2026

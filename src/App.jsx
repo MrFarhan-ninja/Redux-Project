@@ -11,7 +11,7 @@
 // export default App;
 
 
-import Counter from "./features/counter/Counter";
+import Counter from "./features/counter/counter";
 import ToDoMain from "./features/todo/Todo";
 
 function App() {
