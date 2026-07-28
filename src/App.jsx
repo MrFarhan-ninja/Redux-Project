@@ -1,14 +1,4 @@
-// import Counting from './features/counter/counter.jsx'
-// import ToDoMain  from './features/todo/Todo.jsx';
-// let App=()=>{
-//   return(
-//     <div>
-//       <ToDoMain />
-//     </div>
-//   )
-// }
-
-// export default App;
+;
 
 
 import Counter from "./features/counter/counter";
