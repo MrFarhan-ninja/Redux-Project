@@ -71,7 +71,6 @@ src/
 
 ---
 
-## 📸 Screenshots
 
 
 
@@ -86,22 +85,13 @@ src/
 Notion Link : https://app.notion.com/p/Redux-Toolkit-My-Learning-Journey-3aa376ba1ee080018dd8ccdfcc862357?source=copy_link
 
 
-
 ## 🌐 Live Demo
 
-Replace with your Vercel URL
+- 🚀 [Live Project](https://redux-project-beige.vercel.app/)
+- 📖 [Documentation]( https://app.notion.com/p/Redux-Toolkit-My-Learning-Journey-3aa376ba1ee080018dd8ccdfcc862357?source=copy_link)
+- 🎥 Project Video (In the LinkedIn Post)
 
-```
-Live Project Link : https://redux-project-beige.vercel.app/
 
-
----
-
-## 🎥 Project Explanation
-
-Attach the video link after uploading.
-
----
 
 ## 🎯 What I Learned
 
